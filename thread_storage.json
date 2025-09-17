@@ -1,0 +1,115 @@
+{
+  "threads": {
+    "T001": {
+      "thread_id": "T001",
+      "topic": "Scheduling workouts around travels",
+      "category": "lifestyle",
+      "priority": 2,
+      "status": "active",
+      "created_at": "2025-08-17T22:55:10.102847",
+      "last_updated": "2025-08-17T23:17:58.548801",
+      "context": "Rohan is experiencing fatigue and needs help scheduling workouts around travels | Rohan is experiencing fatigue and needs help scheduling workouts around travels | Rohan is experiencing fatigue and needs help scheduling workouts around travels | Rohan is experiencing fatigue and needs help scheduling workouts around travels | Rohan is experiencing fatigue and needs help scheduling workouts around travels | Rohan is experiencing fatigue and needs help scheduling workouts around travels | Rohan is experiencing fatigue and needs help scheduling workouts around travels",
+      "action_items": [
+        "Explore scheduling options",
+        "Discuss fatigue management strategies",
+        "Schedule call with Rachel to discuss physical training and mobility",
+        "Review revised workout routine",
+        "Schedule call with Carla for nutrition plans",
+        "Incorporate relaxation techniques for better sleep quality"
+      ],
+      "resolution_summary": "",
+      "tags": [
+        "travel",
+        "exercise",
+        "fatigue",
+        "workout",
+        "workout routine",
+        "workout scheduling",
+        "fatigue management",
+        "sleep"
+      ],
+      "message_count": 12,
+      "messages": [
+        {
+          "role": "rohan",
+          "content": "Hi Ruby, thanks for following up. I've reviewed the revised workout routine and I'm good with the new exercises. Functional strength and flexibility exercises will definitely help with my travels. Let's schedule that call with Carla to discuss the nutrition plans. How about tomorrow at 3 PM Singapore time?",
+          "timestamp": "2025-08-17T23:06:57.753298"
+        },
+        {
+          "role": "coach",
+          "content": "2025-01-08 20:44:00 Advik: I've reviewed your wearable data and noticed that your sleep patterns have been inconsistent over the past week. To optimize your workout routine for travel, I recommend incorporating relaxation techniques, such as deep breathing exercises, 30 minutes before bedtime to improve sleep quality.\n2025-01-08 16:44:00 Ruby: I've noted your follow-up call with Carla in 2 weeks. In the meantime, I'll review your schedule and optimize your workout routine to ensure a seamless travel experience.\n",
+          "timestamp": "2025-08-17T23:17:58.548801"
+        },
+        {
+          "role": "rohan",
+          "content": "Thanks Advik, I'll definitely incorporate those relaxation techniques into my bedtime routine. Been feeling slightly anxious about my sleep patterns lately. Ruby, please make sure to prioritize my travel schedule when optimizing my workout routine, thanks!",
+          "timestamp": "2025-08-17T23:17:58.548801"
+        }
+      ]
+    },
+    "T002": {
+      "thread_id": "T002",
+      "topic": "Scheduling workouts around travels",
+      "category": "lifestyle",
+      "priority": 2,
+      "status": "active",
+      "created_at": "2025-08-17T22:56:14.494421",
+      "last_updated": "2025-08-17T22:56:14.494421",
+      "context": "Rohan is experiencing fatigue and needs help scheduling workouts around travels",
+      "action_items": [
+        "Explore scheduling options",
+        "Discuss fatigue management strategies"
+      ],
+      "resolution_summary": "",
+      "tags": [
+        "travel",
+        "exercise",
+        "fatigue"
+      ],
+      "message_count": 0,
+      "messages": []
+    },
+    "T003": {
+      "thread_id": "T003",
+      "topic": "Dietary Habits and Nutrition Plan",
+      "category": "lifestyle",
+      "priority": 2,
+      "status": "active",
+      "created_at": "2025-08-17T23:08:53.888400",
+      "last_updated": "2025-08-17T23:14:54.853828",
+      "context": "Rohan is sharing dietary habits for personalized nutrition recommendations | Rohan shared 24-hour food log for personalized nutrition recommendations | Rohan is implementing new snack options for travels and tracking progress",
+      "action_items": [
+        "Review logged food intake",
+        "Provide personalized nutrition plan",
+        "Track progress",
+        "Review progress in 2 weeks"
+      ],
+      "resolution_summary": "",
+      "tags": [
+        "nutrition",
+        "diet",
+        "travel"
+      ],
+      "message_count": 6,
+      "messages": [
+        {
+          "role": "rohan",
+          "content": "Thanks Carla! I've logged my food intake for the past 24 hours. Will share the update with you before our call tomorrow. Looking forward to discussing my nutrition plan and how it can support my new exercise regimen, especially with my travel schedule.",
+          "timestamp": "2025-08-17T23:10:51.241856"
+        },
+        {
+          "role": "coach",
+          "content": "2025-01-06 16:42:00 Carla: Call completed. Based on our discussion and review of your food log, I recommend increasing protein intake to support muscle growth and optimizing your nutrition plan to accommodate your travel schedule. I've provided guidance on sustainable snack options for your travels. Please implement the changes and track your progress. Let's schedule a follow-up call in 2 weeks to review your progress and make any necessary adjustments.\n2025-01-06 16:42:00 Carla: Let's dive into your food log and discuss how we can make adjustments to support your new exercise regimen and travel schedule. I'll also provide guidance on sustainable snack options for your travels.\n2025-01-06 14:42:00 Carla: I'm excited to review your food log and discuss how we can optimize your nutrition plan to support your new exercise regimen and travel schedule. Let's focus on making sustainable changes that fit your lifestyle!\n2025-01-05 22:42:00 Carla: Looking forward to reviewing your food log and discussing how we can optimize your nutrition plan to support your new exercise regimen and travel schedule. Remember, it's all about making sustainable changes that fit your lifestyle!\n",
+          "timestamp": "2025-08-17T23:14:54.853828"
+        },
+        {
+          "role": "rohan",
+          "content": "Thanks Carla! I'm looking forward to implementing the new snack options for my travels. Will make sure to track my progress and schedule the follow-up call in 2 weeks.",
+          "timestamp": "2025-08-17T23:14:54.853828"
+        }
+      ]
+    }
+  },
+  "thread_counter": 4,
+  "last_saved": "2025-08-17T23:17:58.548801"
+}
